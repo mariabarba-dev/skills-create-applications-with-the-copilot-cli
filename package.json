@@ -1,0 +1,15 @@
+{
+  "name": "skills-create-applications-with-the-copilot-cli-calculator",
+  "version": "0.1.0",
+  "description": "CLI calculator supporting add, sub, mul, div",
+  "main": "src/calculator.js",
+  "bin": {
+    "calculator": "src/calculator.js"
+  },
+  "scripts": {
+    "start": "node src/calculator.js"
+  },
+  "keywords": ["calculator", "cli", "math"],
+  "author": "mariabarba-dev",
+  "license": "MIT"
+}
